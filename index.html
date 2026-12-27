@@ -3,13 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0;url=./jogo.html">
   <title>Ate Você</title>
 </head>
 <body>
-  <p>Abrindo o jogo...</p>
+  <p>Abrindo...</p>
+
   <script>
-    window.location.replace("./jogo.html");
+    function abrirJogo() {
+      if (location.pathname.endsWith("/atevoce/")) {
+        location.replace("./jogo.html");
+      }
+    }
+
+    abrirJogo();
+
+    window.addEventListener("pageshow", abrirJogo);
   </script>
 </body>
 </html>
